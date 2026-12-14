@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Game</title>
+    <style>
+        body {
+            text-align: center;
+            background: #222;
+            color: white;
+            font-family: Arial;
+            padding-top: 80px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            cursor: pointer;
+            background: limegreen;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎮 Click Challenge!</h1>
+    <h2>Score: <span id="score">0</span></h2>
+
+    <button onclick="addScore()">CLICK ME!</button>
+
+    <script>
+        let score = 0;
+
+        function addScore() {
+            score++;
+            document.getElementById("score").innerText = score;
+        }
+    </script>
+
+</body>
+</html>
